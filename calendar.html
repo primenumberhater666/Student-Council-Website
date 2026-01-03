@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+    <title> JKCS StuCo Website - Calendar</title>
+    <link rel="stylesheet" href ="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="calendar.css">
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section class="calendarHeader">
+        <nav>
+            <a href="index.html"><img src="images/JKCS-logo-horizontal-black.png"></a>
+            <div class="navigation" id="navi">
+               <i class="fa fa-times" onclick="hideMenu()"></i>
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <!-- <li><a href="merch.html">MERCH</a></li> -->
+                        <li><a href="calendar.html">CALENDAR</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                        <li><a href="https://docs.google.com/document/d/1m0tf3C7_vZBgkrdzMqt0_sUkRBersXffMs4DLe-g8Xg/edit?usp=sharing">APPLY</a></li>
+                    </ul> 
+                    
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class="aboutText">
+            <h1>CALENDAR</h1>  
+        </div>
+    </section> 
+
+<!-- Calendar (ask brendan what he wants here ig)-->
+
+<section class="cal">
+    <div class="calendar">
+        <h1> Events Calendar </h1>
+        <div class="calendar-container">
+        <iframe src="https://calendar.google.com/calendar/embed?src=c_d2ac36fa84278b747e1ff007488127f35574aec63d3ee5e051eae1d10ff90eb7%40group.calendar.google.com&ctz=America%2FVancouver" style="border: 0" 
+        width="100%" height="600" frameborder="0" scrolling="yes">
+    </iframe>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<section class = "footer">
+    <div class = "leftFooter"> 
+        <h4> Have Feedback or Suggestions?</h4>
+        
+        <p>We value feedback from our users. <br>If you have any ideas or suggestions for our website, or if you encounter any bugs during your visit, please
+            do not hesitate to contact us <a href="https://forms.gle/m6HGZR7ZLXQ26KF56" style="color:rgb(196, 196, 183)">here</a>.
+    </div>
+    <div class="footerBottom">
+    <div class="footerText">
+        <p> John Knox Executive Student Council 2023</p>
+    </div>
+    <div class="logo-container">
+        <a href="https://www.instagram.com/johnknoxchristian/?hl=en" target="_blank" >
+        <img src="images/Instagram Logo.png" alt = "Instagram">
+    </div>
+</div>
+</section>
+<!-- JS for menu (mobile) -->
+<script>
+
+    var navi = document.getElementById("navi");
+
+    function showMenu(){
+        navi.style.right = "0px";
+    }
+
+    function hideMenu(){
+        navi.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+
+</html>

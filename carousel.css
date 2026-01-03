@@ -1,0 +1,60 @@
+
+.columns{
+    flex-basis: 31%;
+    background: #f7d8d8;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.5s;
+}
+h3{
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+.columns:hover{
+    box-shadow: 0 0 20px 0px rgba(0,0,0,0.35)
+}
+.columns{
+    width: 50%;
+    height: 250px;
+    display: inline-block;
+    margin: 0 20px;
+    overflow: hidden;
+}
+
+.columns:before{
+    display: block;
+    text-align: center;
+    line-height: 400px;
+}
+.flickity-page-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+  
+  
+.flickity-page-dots .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #333;
+    margin: 0 5px;
+}
+  
+  
+.flickity-page-dots .dot.is-selected {
+    background: #ff9900;
+}
+
+button::-moz-focus-inner,
+a::-moz-focus-inner {
+  border: 0;
+}
+
+
+.flickity-enabled.is-click-drag .flickity-viewport:focus {
+  outline: none;
+}

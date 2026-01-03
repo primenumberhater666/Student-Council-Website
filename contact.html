@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+    <title> JKCS StuCo Website - Contact</title>
+    <link rel="stylesheet" href ="style.css">
+    <link rel="stylesheet" href ="contact.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section class="imgContactHeader">
+        <nav>
+            <a href="index.html"><img src="images/JKCS-logo-horizontal-black.png"></a>
+            <div class="navigation" id="navi">
+               <i class="fa fa-times" onclick="hideMenu()"></i>
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <!-- <li><a href="merch.html">MERCH</a></li> -->
+                        <li><a href="calendar.html">CALENDAR</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                        <li><a href="https://docs.google.com/document/d/1m0tf3C7_vZBgkrdzMqt0_sUkRBersXffMs4DLe-g8Xg/edit?usp=sharing">APPLY</a></li>
+                    </ul> 
+                    
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class="aboutText">
+            <h1>CONTACT US</h1>
+        </div>
+</section> 
+
+<!-- Contact Us Body -->
+<section class = "contact">
+    <div class="contactHeader">
+        <h1> Contact Us</h1>
+        <p> The Student Council does not exist without YOUR input and support! Please feel free to contact us through our socials if you have any questions, ideas, feedback, or concerns. <br>Alternatively, you can email<b> exec.coun@myjkcs.ca</b></p>
+        <p> Our instagram page can be found <a href="https://www.instagram.com/johnknoxchristian/?hl=en" target="_blank" style="color:burlywood ">here</a>.</p>
+        <h2> Website Issues</h2>
+        <p> Please send us a message through the email listed above. If there is an urgent issue that
+            needs to be fixed immediately, please email <b>spen.liu.2024@myjkcs.ca</b>
+        </p>
+    </div>
+
+</section>
+
+<!-- Footer -->
+<section class = "footer">
+    <div class = "leftFooter"> 
+        <h4> Have Feedback or Suggestions?</h4>
+        
+        <p>We value feedback from our users. <br>If you have any ideas or suggestions for our website, or if you encounter any bugs during your visit, please
+            do not hesitate to contact us <a href="https://forms.gle/m6HGZR7ZLXQ26KF56" style="color:rgb(196, 196, 183)">here</a>.
+    </div>
+    <div class="footerBottom">
+    <div class="footerText">
+        <p> John Knox Executive Student Council 2023</p>
+    </div>
+    <div class="logo-container">
+        <a href="https://www.instagram.com/johnknoxchristian/?hl=en" target="_blank" >
+        <img src="images/Instagram Logo.png" alt = "Instagram">
+    </div>
+</div>
+</section>
+<!-- JS for menu (mobile) -->
+<script>
+
+    var navi = document.getElementById("navi");
+
+    function showMenu(){
+        navi.style.right = "0px";
+    }
+
+    function hideMenu(){
+        navi.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+
+</html>

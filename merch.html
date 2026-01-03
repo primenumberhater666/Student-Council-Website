@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+    <title> JKCS StuCo Website - Merch</title>
+    <link rel="stylesheet" href ="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="carousel.css">
+    <link rel="stylesheet" href="merch.css">
+    <link rel="stylesheet" href="font-awesome-4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <section class="thirdHeader">
+        <nav>
+            <a href="index.html"><img src="images/JKCS-logo-horizontal-black.png"></a>
+            <div class="navigation" id="navi">
+               <i class="fa fa-times" onclick="hideMenu()"></i>
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <!-- <li><a href="merch.html">MERCH</a></li> -->
+                        <li><a href="calendar.html">CALENDAR</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul> 
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class="aboutText">
+            <h1>OUR MERCH</h1>  
+        </div>
+</section> 
+
+<!--  Merch Section -->
+<section id ="merch-display">
+    <div class="merch-header">
+        <h1> Merch Releasing Soon</h1>
+    </div>
+    <div class = "merchrows">
+            <div class = "rows">
+                <div class="merchrows-col">
+                    <img src="images/merch-sept-1.jpg">
+                    <h3> Knox Sweater I</h3>
+                    <p> This sweater is a part of our latest student council collection featuring the theme verse of this school year. It is composed of 50/50 preshrunk cotton and polyester to make up this sandy coloured sweater. </p>
+                </div>
+                <div class="merchrows-col">
+                    <img src="images/merch_sept.2.jpg">
+                    <h3> Knox Sweater II</h3>
+                    <p> This sweater is a part of our newest student council merchandise collection featuring the theme verse of the 2023/2024 school year. It is a pill-resistant fleece sandy sweater composed of 50/50 preshrunk cotton and polyester. </p>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+<!-- Footer -->
+<section class = "footer">
+    <div class = "leftFooter"> 
+        <h4> Have Feedback or Suggestions?</h4>
+        
+        <p>We value feedback from our users. <br>If you have any ideas or suggestions for our website, or if you encounter any bugs during your visit, please
+            do not hesitate to contact us <a href="url" style="color:rgb(196, 196, 183)">here</a>.
+    </div>
+    <div class="footerBottom">
+    <div class="footerText">
+        <p> John Knox Executive Student Council 2023</p>
+    </div>
+    <div class="logo-container">
+        <a href="https://www.instagram.com/johnknoxchristian/?hl=en" target="_blank" >
+        <img src="images/Instagram Logo.png" alt = "Instagram">
+    </div>
+</div>
+</section>
+<!-- JS for menu (mobile) -->
+<script>
+
+    var navi = document.getElementById("navi");
+
+    function showMenu(){
+        navi.style.right = "0px";
+    }
+
+    function hideMenu(){
+        navi.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+
+</html>
